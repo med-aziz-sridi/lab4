@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info: { title: API Users, version: 1.0.0 }
+servers: [{ url: http://localhost:3000 }]
+paths:
+/users:
+get: { summary: List, responses: { "200": { description: OK } } }
+post: { summary: Create, responses: { "200": { description: OK } } }
+/users/{id}:
+get: { summary: Get, responses: { "200": { description: OK } } }
+put: { summary: Modify, responses: { "200": { description: OK } } }
+delete: { summary: Delete, responses: { "200": { description: OK } } }
